@@ -1,5 +1,5 @@
 import { useParams } from "react-router";
-import UserCard from "../../shared/components/userCard/UserCard";
+import UserCard from "../../shared/components/UserCard/UserCard";
 
 const Profile = () => {
     const params = useParams();

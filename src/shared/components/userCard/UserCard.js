@@ -1,4 +1,4 @@
-import { Avatar, Card, CardContent, TextField } from "@mui/material";
+import { Avatar, Card, CardContent } from "@mui/material";
 import { useEffect, useState } from "react";
 
 const UserCard = ({ userId }) => {

@@ -1,19 +1,22 @@
-import { BrowserRouter, Route, Routes, useNavigate } from 'react-router';
+import { BrowserRouter, Route, Routes } from 'react-router';
 
-import './App.css';
+import classes from "./App.module.css";
 import Profile from './users/pages/Profile';
-import { Button } from '@mui/material';
-import NavBar from './shared/components/navigation/NavBar';
+import NavBar from './shared/components/Navigation/NavBar';
+import Sessions from './sessions/pages/Sessions';
 
 
 function App() {
   return (
-    <div className='App'>
+    <div className={classes.App}>
       <BrowserRouter >
         <NavBar />
-        <Routes>
-          <Route path='profile/:uid' element={<Profile />} />
-        </Routes>
+        <div className={classes.InnerPage}>
+          <Routes>
+            <Route path='profile/:uid' element={<Profile />} />
+            <Route path='sessions' element={<Sessions />} />
+          </Routes>
+        </div>
       </BrowserRouter>
     </div>
   );
