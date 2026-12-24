@@ -4,21 +4,23 @@ import classes from "./App.module.css";
 import Profile from './users/pages/Profile';
 import NavBar from './shared/components/Navigation/NavBar';
 import Sessions from './sessions/pages/Sessions';
+import SessionDetail from './sessions/pages/SessionDetail';
 
 
 function App() {
   return (
-    <div className={classes.App}>
-      <BrowserRouter >
-        <NavBar />
+    <BrowserRouter >
+      <NavBar />
+      <div className={classes.App}>
         <div className={classes.InnerPage}>
           <Routes>
             <Route path='profile/:uid' element={<Profile />} />
             <Route path='sessions' element={<Sessions />} />
+            <Route path='sessionDetail/:sid' element={<SessionDetail />} />
           </Routes>
         </div>
-      </BrowserRouter>
-    </div>
+      </div>
+    </BrowserRouter>
   );
 }
 

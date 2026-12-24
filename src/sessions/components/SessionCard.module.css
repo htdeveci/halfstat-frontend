@@ -1,0 +1,12 @@
+.Card {
+    cursor: pointer;
+}
+
+.CardHeader {
+    background-color: rgb(148, 223, 141);
+    transition: background-color 0.3s;
+}
+
+.Card:hover .CardHeader {
+    background-color: rgb(94, 158, 89);
+}

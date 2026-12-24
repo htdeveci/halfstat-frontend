@@ -1,12 +1,14 @@
 .App {
   text-align: center;
   background-color: rgb(7, 46, 3);
-  height: 100vmin;
+  /* height: 100vmin; */
+  min-height: 100vh;
+  min-height: 100dvh;
   padding: 0 4rem;
 }
 
 .InnerPage {
-  background-color: rgb(61, 61, 61);
+  background-color: rgb(172, 172, 172);
   width: 80%;
   justify-self: center;
   /* height: 100%; */

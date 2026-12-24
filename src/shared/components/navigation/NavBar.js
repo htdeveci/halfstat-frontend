@@ -1,15 +1,23 @@
-import { Button } from "@mui/material";
+import { AppBar, Button, Toolbar } from "@mui/material";
 import { useNavigate } from "react-router";
 
 const NavBar = () => {
     const navigate = useNavigate();
 
+    const navigationHandler = (url) => {
+        navigate(url);
+    }
+
     return (
         <>
-            <Button variant='contained' onClick={() => navigate("/")}>Home</Button>
-            <Button variant='contained' onClick={() => navigate("/sessions")}>Sessions</Button>
-            <Button variant='contained' onClick={() => navigate("/match")}>Matches</Button>
-            <Button variant='contained' onClick={() => navigate("/profile/12345")}>Profile</Button>
+            <AppBar position="static" sx={{ alignItems: "end" }}>
+                <Toolbar>
+                    <Button color="inherit" onClick={navigationHandler.bind(null, "/")}>Home</Button>
+                    <Button color="inherit" onClick={navigationHandler.bind(null, "/sessions")}>Sessions</Button>
+                    <Button color="inherit" onClick={navigationHandler.bind(null, "/match")}>Matches</Button>
+                    <Button color="inherit" onClick={navigationHandler.bind(null, "/profile/12345")}>Profile</Button>
+                </Toolbar>
+            </AppBar>
         </>
     );
 }
